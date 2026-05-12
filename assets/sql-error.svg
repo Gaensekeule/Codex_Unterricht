@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-labelledby="title desc">
+  <title id="title">SQL error meme</title>
+  <desc id="desc">SQL error joke poster</desc>
+  <rect width="640" height="420" fill="#fff4ef"/>
+  <rect x="52" y="42" width="536" height="336" rx="14" fill="#fffdf8" stroke="#b8462d" stroke-width="10"/>
+  <text x="320" y="112" text-anchor="middle" font-family="Arial, sans-serif" font-size="43" font-weight="900" fill="#b8462d">SQL SAGT NEIN</text>
+  <text x="320" y="175" text-anchor="middle" font-family="Consolas, monospace" font-size="30" font-weight="700" fill="#17202a">near "FROMM": syntax error</text>
+  <path d="M212 286h216M232 246l-58 40 58 40M408 246l58 40-58 40" fill="none" stroke="#17202a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="358" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#65717d">ERST LESEN, DANN SEMIKOLON</text>
+</svg>

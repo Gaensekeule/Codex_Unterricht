@@ -1,0 +1,12 @@
+# Local/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Keep the teaching SQLite database in this repository on purpose.
+!data/radundtat.sqlite
