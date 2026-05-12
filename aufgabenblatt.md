@@ -24,6 +24,8 @@ Die SQLite-Datei liegt hier:
 `data/radundtat.sqlite`
 
 Das Schema liegt zusaetzlich als Textdatei in `sql/schema.sql`.
+Wenn ein Online SQLite Tool die Datei nicht oeffnen kann, nutzt `sql/radundtat_dump.sql`.
+Diese Datei kann in ein SQL-Fenster kopiert und ausgefuehrt werden.
 
 Empfohlene Werkzeuge:
 

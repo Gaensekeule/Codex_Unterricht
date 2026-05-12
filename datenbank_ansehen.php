@@ -20,7 +20,7 @@ page_header('Datenbank ansehen');
     </article>
     <article class="card">
         <h2>Online-Viewer</h2>
-        <p>Ein Online SQLite Viewer geht auch. Nutze dafuer nur diese fiktive Unterrichtsdatenbank.</p>
+        <p>Viele Online-Tools koennen keine fertige .sqlite-Datei lesen. Nutze dort lieber <code>sql/radundtat_dump.sql</code> und fuehre den SQL-Text aus.</p>
     </article>
 </section>
 
@@ -48,5 +48,9 @@ page_header('Datenbank ansehen');
     <p>In PHP wird SQLite in dieser Aufgabe mit PDO verbunden. Die DSN-Zeichenkette beginnt mit <code>sqlite:</code> und danach folgt der Dateipfad.</p>
 </section>
 
-<?php page_footer(); ?>
+<section class="panel" style="margin-top:18px">
+    <h2>Online importieren</h2>
+    <p>Wenn ein Online SQLite Tool beim Oeffnen von <code>radundtat.sqlite</code> einen Fehler zeigt, kopiere den Inhalt von <code>sql/radundtat_dump.sql</code> in das SQL-Fenster und fuehre ihn aus.</p>
+</section>
 
+<?php page_footer(); ?>
